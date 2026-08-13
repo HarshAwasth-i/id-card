@@ -29,12 +29,6 @@ cd id-card
 open index.html   # or double-click the file
 ```
 
-### Hosting on GitHub Pages
-
-1. Go to **Settings → Pages** in this repo
-2. Under **Source**, select the `main` branch and root folder
-3. Save — GitHub will give you a live URL to share
-
 ## Project Structure
 
 ```
